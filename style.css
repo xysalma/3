@@ -1,0 +1,109 @@
+/* ==== STYLE UNTUK WEBSITE SEKOLAH ==== */
+
+/* Reset dan gaya umum */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: #004aad;
+  color: white;
+  padding: 25px 15px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+  letter-spacing: 1px;
+}
+
+header p {
+  margin: 5px 0 0;
+  font-style: italic;
+}
+
+/* Navigasi */
+nav {
+  background: #00357a;
+  display: flex;
+  justify-content: center;
+  padding: 12px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px 20px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffcc00;
+}
+
+/* Container utama */
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 25px;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 10px;
+}
+
+/* Judul bagian */
+h2 {
+  color: #004aad;
+  border-bottom: 3px solid #004aad;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+/* Setiap bagian profil */
+.section {
+  margin-bottom: 35px;
+}
+
+/* Daftar misi */
+ul {
+  list-style-type: disc;
+  margin-left: 25px;
+}
+
+/* Footer */
+.footer {
+  background-color: #004aad;
+  color: white;
+  text-align: center;
+  padding: 18px;
+  font-size: 0.9em;
+  margin-top: 40px;
+}
+
+/* Responsif untuk HP dan tablet */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.6em;
+  }
+
+  .container {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  nav {
+    flex-direction: column;
+  }
+
+  nav a {
+    margin: 5px 0;
+  }
+}
